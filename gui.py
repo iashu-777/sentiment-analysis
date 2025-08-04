@@ -5,7 +5,7 @@ from tkinter import messagebox
 import pickle
 import joblib
 
-# Load the model and vectorizer (adjust file names as needed).
+# Load the model and vectorizer (adjust file names as needed)..
 model = joblib.load('sentiment_model.pkl')
 vectorizer = joblib.load('vectorizer.pkl')
 
