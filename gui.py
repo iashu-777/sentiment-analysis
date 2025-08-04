@@ -9,7 +9,7 @@ import joblib
 model = joblib.load('sentiment_model.pkl')
 vectorizer = joblib.load('vectorizer.pkl')
 
-# Clean text function
+# Clean text function.
 def clean_text(text):
     # You already have this logic in your code — put actual clean logic here
     import re
